@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "AMON",
+      "email": "x@hotmail.com",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "1f9c",
+      "email": "nose@gmial.com",
+      "password": "1234",
+      "role": "user"
+    },
+    {
+      "id": "fa7b",
+      "name": "camilo",
+      "email": "nose@gmail.com",
+      "password": "1234",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "70fc",
+      "title": "sdsadsad",
+      "status": "pending",
+      "userId": "1911"
+    }
+  ]
+}
